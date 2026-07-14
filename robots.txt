@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newmeharemail-ux.github.io/sunreserve/sitemap.xml
